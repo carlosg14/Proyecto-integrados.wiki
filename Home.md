@@ -1,6 +1,6 @@
 **Ética y Deontología**
 
-
+Consignas:
 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
