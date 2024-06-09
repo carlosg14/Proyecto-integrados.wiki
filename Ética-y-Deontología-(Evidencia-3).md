@@ -35,3 +35,15 @@ Estos artículos nos dicen los siguiente respecto a este caso:
 **Artículo 72:**  “El que edite, venda o reproduzca una obra suprimiendo o cambiando el nombre del autor, el título de la misma o alterando dolosamente su texto;”.
 
 Lo cual nos permite decir que por parte de Félix hay una violacion de esta parte del artículo, ya que él ha utilizado documentación e información del proyecto de desarrollo de la UNC del cual fue participe,  para crear un Software el cual dice ser solamente desarrollado por su equipo de desarrollo. Y por ende no reconociendo a los autores de la documentación que extrajo maliciosamente del proyecto de la UNC.
+
+**6.**
+
+En caso de que un usuario denuncie a una empresa por divulgación de sus datos personales, el usuario ha recurrido a la Ley 25.326 de Protección de Datos Personales. Esta ley establece los principios y lineamientos para la protección de los datos personales de los individuos en Argentina. Esto se debe a que el usuario puede respaldar jurídicamente su denuncia aportando las siguientes pruebas:
+* **Evidencia de la divulgación de sus datos personales**: Esto puede incluir copias de documentos, correos electrónicos, mensajes de texto o cualquier otro tipo de comunicación que muestre que sus datos personales fueron divulgados sin su consentimiento.
+* **Daños y perjuicios sufridos**: Si el usuario ha sufrido daños y perjuicios como consecuencia de la divulgación de sus datos personales, puede presentar pruebas de estos daños, como facturas, recibos o informes médicos.
+* **Falta de consentimiento**: El usuario debe demostrar que no dio su consentimiento para la divulgación de sus datos personales. Esto puede hacerse mediante una declaración jurada o mediante la presentación de cualquier otro tipo de prueba que demuestre que no se obtuvo el consentimiento del usuario.
+
+El usuario puede respaldar jurídicamente su denuncia, puede iniciar las siguientes acciones legales:
+
+* **Presentar una denuncia ante la Agencia Nacional de Protección de Datos Personales (ANPD)**: La ANPD es el organismo encargado de velar por el cumplimiento de la Ley 25.326. Si la ANPD determina que la empresa ha violado la ley, puede imponer sanciones administrativas.
+* **Iniciar una acción judicial**: El usuario puede iniciar una acción judicial contra la empresa para reclamar una indemnización por los daños y perjuicios sufridos como consecuencia de la divulgación de sus datos personales.
