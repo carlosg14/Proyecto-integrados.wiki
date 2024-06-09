@@ -37,6 +37,7 @@ Estos artículos nos dicen los siguiente respecto a este caso:
 Lo cual nos permite decir que por parte de Félix hay una violacion de esta parte del artículo, ya que él ha utilizado documentación e información del proyecto de desarrollo de la UNC del cual fue participe,  para crear un Software el cual dice ser solamente desarrollado por su equipo de desarrollo. Y por ende no reconociendo a los autores de la documentación que extrajo maliciosamente del proyecto de la UNC.
 
 **3.**
+
 A los meses, Alejandra decide renunciar, decide irse al exterior, más precisamente a España, con ella lleva un pendrive con todo el sistema fuentes y datos y lo adapta para otras instituciones en Europa, basándose en su experiencia previa, y conocimiento del sistema de la UNC, debido a esto, se decide realizar una denuncia a Alejandra por la reutilización del código a nivel internacional, por eso, el organismo puede invocar el Convenio de Budapest para respaldar sus acciones legales. El convenio establece procedimientos para la cooperación internacional en la investigación y enjuiciamiento de delitos cibernéticos, lo que permite a la empresa buscar asistencia legal de otros países involucrados para abordar el problema de manera efectiva.
 
 **4.**
